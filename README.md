@@ -1,56 +1,138 @@
-# Welcome to your Expo app 👋
+# FitPulse - Fitness Tracking Mobile App
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+[![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://reactnative.dev/)
+[![Expo](https://img.shields.io/badge/Expo-1B1F23?style=for-the-badge&logo=expo&logoColor=white)](https://expo.dev/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 
-## Get started
+## 📸 Demo Video
 
-1. Install dependencies
+[▶ Watch FitPulse Demo](./Screen%20Recording%202026-05-18%20154033.mp4)
 
-   ```bash
-   npm install
-   ```
 
-2. Start the app
+## 📋 Overview
 
-   ```bash
-   npx expo start
-   ```
+**FitPulse** is a comprehensive fitness tracking mobile application built with React Native and Expo. It helps users monitor their daily physical activity, analyze health metrics, and stay motivated on their wellness journey through real-time step tracking and insightful health analytics.
 
-In the output, you'll find options to open the app in a
+## ✨ Features
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+### Core Features
+- 🚶 **Real-time Step Tracking** - Start/stop functionality with live step counter
+- 📊 **Weekly Activity Charts** - Visual bar charts showing step history by day
+- 💚 **BMI Calculator** - Visual scale with category indicators (Underweight, Normal, Overweight, Obese)
+- ⚡ **Metabolism Tracking** - Efficiency percentage based on daily activity
+- 🎯 **Intensity Monitor** - Active minutes tracking with daily goals
+- 📈 **Daily Summary** - Steps, calories burned, and distance covered
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+### Technical Features
+- 💾 **Automatic Data Persistence** - All data saved locally using AsyncStorage
+- 🎨 **Modern UI** - Clean interface with smooth animated transitions
+- 📱 **Cross-Platform** - Works seamlessly on both iOS and Android
+- 🔄 **Real-time Updates** - Live progress bars and metrics
 
-## Get a fresh project
+## 🛠 Tech Stack
 
-When you're ready, run:
+- **Framework**: React Native with Expo
+- **Language**: TypeScript
+- **Navigation**: Expo Router (File-based routing)
+- **State Management**: React Context API
+- **Storage**: AsyncStorage
+- **Icons**: Expo Vector Icons
+- **Animations**: React Native Animated API
+- **Version Control**: Git & GitHub
+- **CI/CD**: GitHub Actions
 
+## 📦 Installation
+
+### Prerequisites
+- Node.js (v18 or later)
+- npm or yarn
+- Expo Go app on your mobile device (for testing)
+
+### Setup Steps
+
+1. **Clone the repository**
 ```bash
-npm run reset-project
+git clone https://github.com/yourusername/fitpulse.git
+cd fitpulse
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+2. **Install dependencies**
+```bash
+npm install
+```
 
-### Other setup steps
+3. **Start the development server**
+```bash
+npx expo start
+```
 
-- To set up ESLint for linting, run `npx expo lint`, or follow our guide on ["Using ESLint and Prettier"](https://docs.expo.dev/guides/using-eslint/)
-- If you'd like to set up unit testing, follow our guide on ["Unit Testing with Jest"](https://docs.expo.dev/develop/unit-testing/)
-- Learn more about the TypeScript setup in this template in our guide on ["Using TypeScript"](https://docs.expo.dev/guides/typescript/)
+4. **Run on your device**
+- Scan QR code with Expo Go (Android)
+- Scan QR code with Camera app (iOS)
+- Or press `i` for iOS simulator / `a` for Android emulator
 
-## Learn more
+## 🎮 How to Use
 
-To learn more about developing your project with Expo, look at the following resources:
+### Home Screen
+1. Tap **"Start Walking Tracking"** to begin counting steps
+2. Steps increase automatically every 800ms (simulated walking)
+3. Tap **"Stop Tracking"** to end your walking session
+4. View your daily progress:
+   - Total steps with goal percentage
+   - Calories burned
+   - Distance covered
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+### Weekly Streak
+- Tap on day bubbles (MON-SUN) to mark workout days
+- Visual feedback shows your weekly progress
+- Motivational messages based on streak count
 
-## Join the community
+### Analysis Screen
+- **BMI Section** - Your BMI value with visual scale indicator
+- **Metabolism Section** - Efficiency percentage with donut chart
+- **Intensity Section** - Active minutes with progress tracking
+- **Today's Summary** - Quick view of all daily metrics
+- **Weekly Activity** - Bar chart showing steps for each day
 
-Join our community of developers creating universal apps.
+## 📁 Project Structure
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+```
+fitpulse/
+├── app/
+│   ├── index.tsx              # Home screen (step tracking)
+│   ├── analysis.tsx           # Analysis screen (health metrics)
+│   ├── coach.tsx              # Coach screen (future feature)
+│   └── _layout.tsx            # Root layout with tab navigation
+├── contexts/
+│   └── FitnessContext.tsx     # Global state management
+├── assets/                    # Images and fonts
+└── package.json              # Dependencies
+```
+
+## 🔄 Data Flow
+
+1. **Step Counting** - User starts tracking → Steps increment → Real-time UI updates
+2. **Data Persistence** - Steps saved to AsyncStorage → Persists across app sessions
+3. **Metrics Calculation** - Steps converted to calories, distance, and active minutes
+4. **Weekly History** - Daily steps stored → Displayed in bar chart format
+
+## 🚀 Future Enhancements
+
+- 🔐 **User Authentication** - Personal profiles with custom goals
+- 🌐 **Cloud Sync** - Multi-device data synchronization
+- 📱 **Health Kit Integration** - Apple Health & Google Fit
+- 🏆 **Achievement System** - Badges and weekly challenges
+- 📊 **Advanced Analytics** - Historical trends and insights
+- 👥 **Social Features** - Share progress with friends
+- 🎯 **Custom Goals** - Personalized step, calorie, and distance targets
+
+## 🤝 Contributing
+
+Contributions are welcome! Please feel free to submit a Pull Request.
+
+1. Fork the repository
+2. Create your feature branch (`git checkout -b feature/AmazingFeature`)
+3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
+4. Push to the branch (`git push origin feature/AmazingFeature`)
+5. Open a Pull Request
+
